@@ -1,4 +1,4 @@
-# Config Variables
+# List Of All Config Variables
 ## r_width
 Custom width of the window
 ## r_height
