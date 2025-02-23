@@ -1,17 +1,16 @@
-# List Of All Config Variables
-## r_width
+# r_width
 Custom width of the window
-## r_height
+# r_height
 Custom height of the window
-## r_fullscreen
+# r_fullscreen
 Fullscreen mode
-## r_vsync
+# r_vsync
 Vertical sync
-## r_refresh
+# r_refresh
 Refresh rate of the monitor
-## r_multisamples
+# r_multisamples
 Multisample anti-aliasing
-## g_demogamedll
+# g_demogamedll
 The name of the game DLL for Windows systems
-## g_gamedll
+# g_gamedll
 The name of the game DLL for Windows systems
